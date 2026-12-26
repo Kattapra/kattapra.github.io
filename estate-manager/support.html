@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Support — Estate Manager</title>
+  <meta name="description" content="Estate Manager Support, Getting Started Guide, and Frequently Asked Questions for UK landlords on iPhone, iPad, and Mac.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="site-header-inner">
+      <a class="brand" href="index.html">Estate Manager</a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="index.html">Overview</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="support.html" aria-current="page">Support</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <span class="badge">Help &amp; Documentation</span>
+    <h1>Estate Manager Support</h1>
+    <p class="subtitle">
+      Setup guides, sync &amp; backup help, UK GDPR tools, subscription management, and answers to common questions.
+    </p>
+
+    <section class="card accent-sky">
+      <h2>Getting Started</h2>
+      <ul>
+        <li><strong>No account required:</strong> Open Estate Manager and choose <em>Guided Setup</em> to add your first UK property, or tap <em>Load Sample UK Portfolio</em> to explore realistic properties, mortgages, tenancies, ledgers, and SA105/CT600 tax schedules.</li>
+        <li><strong>Restore an existing vault:</strong> Import a portable <code>.zip</code>, encrypted <code>.zip.embk</code>, or <code>.json</code> backup directly from the Welcome screen or from <strong>Settings &rarr; Sync &amp; Data Vault</strong>.</li>
+        <li><strong>Automatic Double-Entry Ledgers:</strong> Recording rent receipts, mortgage payments, property expenses, leasehold charges, or tenancy deposits automatically updates your General Ledger and UK tax schedules.</li>
+      </ul>
+    </section>
+
+    <h2>Frequently Asked Questions</h2>
+
+    <details class="faq" open>
+      <summary>How do I sync my portfolio between iPhone, iPad, and Mac?</summary>
+      <p>
+        Estate Manager supports two private sync options in <strong>Settings &rarr; Sync &amp; Data Vault</strong>:
+        <strong>iCloud Sync</strong> (uses your personal Apple iCloud private database when signed into the same Apple Account)
+        and <strong>Nearby Device Sync</strong> (transfers encrypted backups directly between your devices over local Wi-Fi
+        with no internet server required).
+      </p>
+    </details>
+
+    <details class="faq">
+      <summary>How do I create an encrypted backup or move my data to a new device?</summary>
+      <p>
+        Go to <strong>Settings &rarr; Sync &amp; Data Vault &rarr; Export Full Backup</strong>. Enter an optional passphrase
+        to create an AES-GCM encrypted <code>.zip.embk</code> archive (recommended for backups containing tenant PII or tax
+        records), or leave the passphrase blank to export a standard <code>.zip</code> archive. Both include SHA-256
+        manifest integrity checks. On your new device, choose <strong>Restore Backup</strong> from the Welcome screen or Settings.
+      </p>
+    </details>
+
+    <details class="faq">
+      <summary>How do I fulfil a tenant Subject Access Request (DSAR) or Right to Erasure?</summary>
+      <p>
+        Open the tenancy workspace and tap the <strong>&ctdot;</strong> menu in the top-right header, then choose
+        <strong>GDPR Data &amp; Erasure</strong>. From there you can export a portable JSON DSAR package (UK GDPR Art. 15)
+        or permanently anonymise tenant and guarantor personal identifiers (Art. 17) while automatically preserving
+        Home Office Right to Rent checks (+1 year post-tenancy) and balanced HMRC accounting records (6 years).
+      </p>
+    </details>
+
+    <details class="faq">
+      <summary>What is included in Standard Edition (Free) vs Estate Manager Pro?</summary>
+      <p>
+        <strong>Standard Edition (Free)</strong> includes 1 Primary Residence, 1 Buy-to-Let property, 1 landlord earner profile,
+        full double-entry ledgers, tenancy &amp; compliance tracking for your rental property, on-device Apple Intelligence,
+        iCloud &amp; Nearby Sync, and full encrypted backup/restore.<br><br>
+        <strong>Estate Manager Pro</strong> unlocks unlimited properties, multi-property tenancies, unlimited joint earners &amp;
+        Form 17 beneficial ownership splits, Corporate SPV entities &amp; CT600 modelling, HMRC MTD JSON / Bridging CSV /
+        SA105 &amp; CT600 PDF / Accountant Trial Balance export packs, optional BYOK Cloud AI (Claude &amp; Gemini), and
+        AI document auto-extraction.
+      </p>
+    </details>
+
+    <details class="faq">
+      <summary>How do I restore purchases, change plans, or cancel a subscription?</summary>
+      <p>
+        To restore an existing Pro subscription on a new device, open <strong>Settings &rarr; Subscription &amp; Plan</strong>
+        and tap <strong>Restore Purchases</strong>. Subscriptions are billed through Apple and can be changed or cancelled
+        anytime via <a href="https://apps.apple.com/account/subscriptions" rel="noopener noreferrer">Apple Account Subscription Settings</a>.
+      </p>
+    </details>
+
+    <details class="faq">
+      <summary>How do optional Claude or Gemini AI keys work?</summary>
+      <p>
+        On-device Apple Intelligence is enabled by default with no API key required. Pro subscribers can optionally configure
+        their own Anthropic Claude or Google Gemini API key in <strong>Settings &rarr; AI Provider</strong>. Keys are stored
+        only in your device's local Keychain (non-syncable) and requests go directly from your device to your chosen provider.
+      </p>
+    </details>
+
+    <details class="faq">
+      <summary>Does Estate Manager file directly with HMRC?</summary>
+      <p>
+        No. Estate Manager prepares on-device SA105, CT600, and MTD quarterly summaries and accountant export packs for your
+        personal records and review with your accountant. It is not affiliated with HMRC or the UK Government and does not
+        provide formal tax, accounting, or legal advice.
+      </p>
+    </details>
+
+    <section class="card accent-emerald" style="margin-top: 24px;">
+      <h2>Contact Support</h2>
+      <p>
+        Need help with a bug, backup recovery, or subscription question? Please include your device model,
+        iOS/macOS version, and Estate Manager version (found in <strong>Settings &rarr; About</strong>).
+      </p>
+      <div class="button-row">
+        <a class="btn btn-primary" href="mailto:support@estate-manager.app?subject=Estate%20Manager%20Support">Email Support</a>
+        <a class="btn" href="privacy.html">Read Privacy Policy</a>
+      </div>
+      <p style="font-size: 0.85rem; margin-top: 12px;">
+        Response target: within 2 UK business days. For billing refunds or subscription changes, please use
+        <a href="https://reportaproblem.apple.com" rel="noopener noreferrer">Apple Report a Problem</a>.
+      </p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-footer-inner">
+      <span>Copyright &copy; 2026 Estate Manager. All rights reserved.</span>
+      <span>
+        <a href="index.html">Overview</a> &middot;
+        <a href="privacy.html">Privacy Policy</a> &middot;
+        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" rel="noopener noreferrer">Apple Standard EULA</a>
+      </span>
+    </div>
+  </footer>
+</body>
+</html>

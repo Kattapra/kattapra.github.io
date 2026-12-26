@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — Estate Manager</title>
+  <meta name="description" content="Estate Manager Privacy Policy. Private by design — your property, tenancy, and UK tax records belong solely to you.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="site-header-inner">
+      <a class="brand" href="index.html">Estate Manager</a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="index.html">Overview</a>
+        <a href="privacy.html" aria-current="page">Privacy Policy</a>
+        <a href="support.html">Support</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <span class="badge">Private by Design</span>
+    <h1>Estate Manager Privacy Policy</h1>
+    <p class="subtitle">
+      Your property, tenancy, ledger, and UK tax records belong solely to you.
+    </p>
+    <p class="meta">Effective Date: 22 December 2026 &middot; Bundle ID: <code>com.PK.Estate-Manager</code></p>
+
+    <section class="card accent-emerald">
+      <h2>1. On-Device Local Storage</h2>
+      <p>
+        All properties, mortgages, transactions, general ledger entries, tenants, compliance certificates, and
+        HMRC tax calculations are stored locally in your device's private SwiftData SQLite database and document
+        vault. Estate Manager operates without any developer-hosted backend servers and does not collect, sell,
+        or share your personal or financial data.
+      </p>
+    </section>
+
+    <section class="card accent-sky">
+      <h2>2. Device &amp; Optional Private Sync</h2>
+      <p>
+        Direct Nearby Device Sync transfers encrypted backups exclusively over your local Wi-Fi or Bluetooth
+        connection between your own devices using Apple MultipeerConnectivity (<code>_estateflow._tcp</code>).
+        When iCloud Sync is enabled, your records and compliance alert states sync solely through your personal
+        Apple iCloud private database (<code>iCloud.com.PK.Estate-Manager</code>), to which the developer has
+        no access.
+      </p>
+    </section>
+
+    <section class="card accent-purple">
+      <h2>3. On-Device &amp; Optional Cloud AI (Bring Your Own Key)</h2>
+      <p>
+        By default, Estate Manager uses Apple Intelligence on-device so your financial prompts never leave your
+        device. If you explicitly opt in to a third-party cloud AI provider (Anthropic Claude or Google Gemini)
+        using your own API key (BYOK), only the prompt and relevant portfolio context you request are transmitted
+        directly from your device to that provider under their respective terms and privacy policies. Your API
+        keys are stored exclusively in your device's local Keychain (non-syncable).
+      </p>
+    </section>
+
+    <section class="card accent-amber">
+      <h2>4. Zero Tracking, Analytics, or Advertising</h2>
+      <p>
+        Estate Manager contains no third-party advertising SDKs, behavioural analytics trackers, crash-reporting
+        brokers, or cross-app tracking. Biometric lock (Face ID / Touch ID) and optional financial balance masking
+        are processed entirely on-device via Apple's LocalAuthentication framework.
+      </p>
+    </section>
+
+    <section class="card accent-teal">
+      <h2>5. Permissions Used</h2>
+      <ul>
+        <li><strong>Camera &amp; Photo Library:</strong> Used only when you choose to scan or import property safety certificates (CP12, EICR, EPC), tenancy agreements, invoices, or receipts into your local vault.</li>
+        <li><strong>Microphone &amp; Speech Recognition:</strong> Used only when you initiate hands-free voice queries, processed on-device.</li>
+        <li><strong>Local Network:</strong> Used only for direct Nearby Device Sync between your own Apple devices on the same Wi-Fi network.</li>
+        <li><strong>Face ID / Touch ID:</strong> Optional biometric lock to protect access to your portfolio records on-device.</li>
+        <li><strong>Notifications:</strong> Local and private iCloud silent notifications for compliance renewals, mortgage rate expiries, and tenancy milestones.</li>
+      </ul>
+    </section>
+
+    <section class="card accent-teal">
+      <h2>6. Subscriptions &amp; Purchases</h2>
+      <p>
+        In-app subscriptions (Estate Manager Pro Monthly and Annual) are billed and managed directly by Apple
+        through the App Store using StoreKit 2. Estate Manager does not receive or store your payment card details.
+        You can manage or cancel your subscription anytime in your
+        <a href="https://apps.apple.com/account/subscriptions" rel="noopener noreferrer">Apple Account Subscription Settings</a>.
+      </p>
+    </section>
+
+    <section class="card accent-rose">
+      <h2>7. Informational Use &amp; Tax Disclaimer</h2>
+      <p>
+        UK Self Assessment (SA105), Corporation Tax (CT600), HMRC Making Tax Digital (MTD) export packs, and tenancy
+        compliance templates are provided for personal record-keeping and informational estimation only and do not
+        constitute formal UK tax, accounting, or legal advice. Future UK tax years marked as provisional reflect
+        unfinalised legislation. Estate Manager is an independent application and is not affiliated with HMRC or the
+        UK Government.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>8. Encrypted Backups, UK GDPR Tools &amp; Deletion</h2>
+      <p>
+        Because all data is stored under your sole control on your device and personal iCloud account, you can
+        export full portable backups — either standard <code>.zip</code> / <code>.json</code> archives or optional
+        passphrase-encrypted <code>.zip.embk</code> archives (AES-GCM with PBKDF2-HMAC-SHA256 key derivation and
+        SHA-256 manifest checksums) — or permanently delete all local data at any time inside
+        <strong>Settings &rarr; Sync &amp; Data Vault</strong>.
+      </p>
+      <p style="margin-top: 10px;">
+        For individual tenancies, Estate Manager provides built-in UK GDPR tools under
+        <strong>Tenancy &rarr; &ctdot; &rarr; GDPR Data &amp; Erasure</strong>:
+      </p>
+      <ul>
+        <li><strong>Subject Access Request (Art. 15):</strong> Export a portable JSON package of tenant/guarantor data, linked applications, service logs, document metadata, and rent ledger entries.</li>
+        <li><strong>Right to Erasure / Anonymisation (Art. 17):</strong> Scrub tenant and guarantor personal identifiers across tenancy, property, applicant, history, rent ledger, and journal memo records while preserving statutory Right to Rent checks (+1 year post-tenancy under Immigration Act 2014) and balanced HMRC accounting records (6 years under UK GDPR Art. 17(3)(b)).</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>9. Legal Terms &amp; Contact</h2>
+      <p>
+        Use of Estate Manager is governed by the
+        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" rel="noopener noreferrer">Apple Standard End User License Agreement (EULA)</a>.
+        For privacy questions or support requests, please visit the <a href="support.html">Support page</a>.
+      </p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-footer-inner">
+      <span>Copyright &copy; 2026 Estate Manager. All rights reserved.</span>
+      <span>
+        <a href="index.html">Overview</a> &middot;
+        <a href="support.html">Support</a> &middot;
+        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" rel="noopener noreferrer">Apple Standard EULA</a>
+      </span>
+    </div>
+  </footer>
+</body>
+</html>
